@@ -19,7 +19,7 @@ The goal is to help stakeholders identify top-performing product sub-categories,
 
 
 ## 🖥️ Preview
-[Dataslid Metropolican Dashboard](https://github.com/Lawal-Jnr-Analyst/Maximum-Commerce-Ltd/blob/main/Sales%20and%20Profit%20Dashboard%20Data.jpg)
+[Maximum Commerce Ltd Dashboard](https://github.com/Lawal-Jnr-Analyst/Maximum-Commerce-Ltd/blob/main/Sales%20and%20Profit%20Dashboard%20Data.jpg)
 >click the image above to see a preview of the final dashboard.
 
 
